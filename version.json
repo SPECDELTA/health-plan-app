@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Check for updates, and a new opening animation.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.7.apk",
-  "sha256": "cab0c2c6d3788bbbf834de3641d40afc42df469f07aeff9257d1041b36643bb2"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Every day now stays at or under your calorie target.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.8.apk",
+  "sha256": "0930a5ea897149981971957c47f692417d5dd8757e2c916f46c7d513ca678f87"
 }
