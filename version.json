@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notes": "321 new meals, many with marinated chicken breast. Detailed, numbered cooking steps in your cook's PDF. No banana, no rice at breakfast, and no shopping list in the PDF.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.2.apk",
-  "sha256": "957e81e5aca6d9084261082c679dbd1ba2632663f7aca55e5a7f88e7acf4d5e5"
+  "versionCode": 14,
+  "versionName": "2.3",
+  "notes": "A meal you give a thumbs down now disappears from the Meals tab. You can bring it back in You.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.3.apk",
+  "sha256": "cde8276bae464b625edf653d4c4e8250f14bdd199425f5d70951f14c5d6c5bb3"
 }
