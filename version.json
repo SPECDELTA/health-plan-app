@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "Every day now stays at or under your calorie target.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.8.apk",
-  "sha256": "0930a5ea897149981971957c47f692417d5dd8757e2c916f46c7d513ca678f87"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "Choose meals by swiping big cards, 6 random options at a time.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.9.apk",
+  "sha256": "5a76d81fc7967ac5bd63c2bf1613e93649eec0c868dc34529ad63166bcc54dff"
 }
