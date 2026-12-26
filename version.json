@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "notes": "A meal you give a thumbs down now disappears from the Meals tab. You can bring it back in You.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.3.apk",
-  "sha256": "cde8276bae464b625edf653d4c4e8250f14bdd199425f5d70951f14c5d6c5bb3"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "notes": "Tap a meal in the Meals tab to see its photo, description, calories, ingredients in grams and cooking steps.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.4.apk",
+  "sha256": "27bf5e0c66b06b58317af09986301f379e04c860972d5680dbcd4484070c8cbd"
 }
