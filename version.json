@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "Choose meals by swiping big cards, 6 random options at a time.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.9.apk",
-  "sha256": "5a76d81fc7967ac5bd63c2bf1613e93649eec0c868dc34529ad63166bcc54dff"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "Real photos on 141 of the 145 meals.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.0.apk",
+  "sha256": "87b778f4950ee002e3f6ce23e02a8afb4897b06a9a74e7744a0c3fc18df092ce"
 }
