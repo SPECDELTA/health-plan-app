@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "notes": "Tap a meal in the Meals tab to see its photo, description, calories, ingredients in grams and cooking steps.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.4.apk",
-  "sha256": "27bf5e0c66b06b58317af09986301f379e04c860972d5680dbcd4484070c8cbd"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "notes": "New Today tab: today's meals with their ingredients in grams and cooking steps.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.5.apk",
+  "sha256": "7c4517dea16b11fd5a127ebdedda52457a3131889a9935e22e2160af9f12221a"
 }
