@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Send your week to your cook.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.6.apk",
-  "sha256": "29dc4253e3f494949726423446cce6b0ac059a04fe663e65b680b5ee7640fffc"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Check for updates, and a new opening animation.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.7.apk",
+  "sha256": "cab0c2c6d3788bbbf834de3641d40afc42df469f07aeff9257d1041b36643bb2"
 }
