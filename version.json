@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
-  "notes": "Create with Gemini: make a picture for any meal with your own Google key.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.1.apk",
-  "sha256": "ca05638624eaac764252f7e0e1733fcf483adf70d0c852850ad522aa6f9d077e"
+  "versionCode": 23,
+  "versionName": "3.2",
+  "notes": "Gemini is removed. Use my photo stays.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.2.apk",
+  "sha256": "2004e4dd1f78928816137cade0cb3a7b9e3f6f21d6885f098a9813885a1993b4"
 }
