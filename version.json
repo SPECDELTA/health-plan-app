@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "notes": "Weight tracking: weigh in once a week, see your chart, and your calories follow.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.0.apk",
-  "sha256": "b73f02b278291c2416c5b18ed02f433c4939caa462818573abeba1543bcacd31"
+  "versionCode": 22,
+  "versionName": "3.1",
+  "notes": "Create with Gemini: make a picture for any meal with your own Google key.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.1.apk",
+  "sha256": "ca05638624eaac764252f7e0e1733fcf483adf70d0c852850ad522aa6f9d077e"
 }
