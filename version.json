@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Every ingredient is shown in grams.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.5.apk",
-  "sha256": "e33076be13790d624740c25246774a5b322a6f971e1e55c37373bd98edd1edc3"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Send your week to your cook.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.6.apk",
+  "sha256": "29dc4253e3f494949726423446cce6b0ac059a04fe663e65b680b5ee7640fffc"
 }
