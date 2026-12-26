@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Choose your own meals, with pictures.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.4.apk",
-  "sha256": "8039a48089fa1c74c6d881f1bc628dd8b9cd9b1dbec81ef42b658d8430ee9cc9"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Every ingredient is shown in grams.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-1.5.apk",
+  "sha256": "e33076be13790d624740c25246774a5b322a6f971e1e55c37373bd98edd1edc3"
 }
