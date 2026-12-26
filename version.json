@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "notes": "Use your own photo for any meal: open the meal and tap Use my photo.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.9.apk",
-  "sha256": "05564b17b3fc22a39a2d87228441feda26bef0875921e6c7f8945d0992127dc6"
+  "versionCode": 21,
+  "versionName": "3.0",
+  "notes": "Weight tracking: weigh in once a week, see your chart, and your calories follow.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.0.apk",
+  "sha256": "b73f02b278291c2416c5b18ed02f433c4939caa462818573abeba1543bcacd31"
 }
