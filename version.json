@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "notes": "Your own meals and breakfasts, a coral icon, a black dark mode and date of birth.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.8.apk",
-  "sha256": "84221c027c115d96db2c8241b49aa6efaff67ef55282ec4540991bd6c8f92f65"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "notes": "Use your own photo for any meal: open the meal and tap Use my photo.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.9.apk",
+  "sha256": "05564b17b3fc22a39a2d87228441feda26bef0875921e6c7f8945d0992127dc6"
 }
