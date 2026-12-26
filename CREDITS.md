@@ -453,3 +453,11 @@ The meal photos in the app are used under the [Creative Commons Attribution 2.0 
 - [Chicken Madras Curry](https://www.flickr.com/photos/jooon/641533864) by Jon Åslund
 - [Berry Blueberry Chai French Toast](https://www.flickr.com/photos/veganfeast/5044015473) by Vegan Feast Catering
 - [Hawaiian Teriyaki Chicken Wing Recipe](https://www.flickr.com/photos/35856236@N06/3709003405) by hawaiianfoodrecipe
+- [General Tso's Chicken](https://www.flickr.com/photos/preppybyday/4665999863) by TheCulinaryGeek
+- [Mmm... coconut curry chicken](https://www.flickr.com/photos/jeffreyww/17609526231) by jeffreyw
+- [Curry rice@06.05.27](https://www.flickr.com/photos/jetalone/154064383) by Hajime NAKANO
+- [Grilled Chicken Chevre Salad Marie Catrib's Food Macro January 28, 20115](https://www.flickr.com/photos/stevendepolo/5397421114) by Steven Depolo
+- [pirri pirri chicken with carrot tabbouleh](https://www.flickr.com/photos/stone-soup/9339797482) by jules
+- [Chicken Fajita](https://www.flickr.com/photos/serita_v/8020098944) by Serita.V
+- [Red Chile Chicken and Rice with Black Beans](https://www.flickr.com/photos/noonch/408358488) by Noonch
+- [Detalle de las Samosas de Verduras y Pollo Tikka](https://www.flickr.com/photos/jlastras/2935030567) by Javier Lastras
