@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notes": "Every meal now has its own photo, so the same picture no longer comes back again and again.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.6.apk",
-  "sha256": "beb3b545bf22104045c3b83c173378367d2116fed995864d3864e08b1aa699ec"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "notes": "A new, simpler look in coral with four tabs: Today, Week, Meals and You.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.7.apk",
+  "sha256": "8c8619db0871d554d7eb4a3a02dd3bb3f458e9ed2929938cd575e45d9bcfbc94"
 }
