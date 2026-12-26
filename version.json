@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "notes": "New Today tab: today's meals with their ingredients in grams and cooking steps.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.5.apk",
-  "sha256": "7c4517dea16b11fd5a127ebdedda52457a3131889a9935e22e2160af9f12221a"
+  "versionCode": 17,
+  "versionName": "2.6",
+  "notes": "Every meal now has its own photo, so the same picture no longer comes back again and again.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.6.apk",
+  "sha256": "beb3b545bf22104045c3b83c173378367d2116fed995864d3864e08b1aa699ec"
 }
