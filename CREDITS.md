@@ -1,0 +1,145 @@
+# Photo credits
+
+The meal photos in the app are used under the [Creative Commons Attribution 2.0 licence](https://creativecommons.org/licenses/by/2.0/). They were cropped and made smaller. Thank you to the photographers.
+
+- [Steel Cut Oats with Berries](https://www.flickr.com/photos/veganfeast/5106051523) by Vegan Feast Catering
+- [Oatmeal in Hazelnut Kreme and Strawberries](https://www.flickr.com/photos/veganfeast/4837814834) by Vegan Feast Catering
+- [Two poached eggs on toast please](https://www.flickr.com/photos/hendry/7159555362) by Kai Hendry
+- [Muesli plus Yoghurt](https://www.flickr.com/photos/rizkapb/2421345327) by Rizka Budiati Szkutnik
+- [Spinach omelette](https://www.flickr.com/photos/mdid/3278835124) by David Pursehouse
+- [Crunchy Jamberry Stuffed French Toast from \#pbco --cereal-coated French toast stuffed with cinnamon peanut butter and signature jamberry ice cream.](https://www.flickr.com/photos/glossmania/20739081996) by Yvette Tan
+- [Chickpea and Spinach Curry](https://www.flickr.com/photos/rusvaplauke/431600807) by rusvaplauke
+- [Indian Rice Pudding](https://www.flickr.com/photos/kimberlykv/2858139997) by Kimberly Vardeman
+- [Steel Cut Oats with Cinnamon Apple](https://www.flickr.com/photos/veganfeast/4604032489) by Vegan Feast Catering
+- [Vegan Banana Chocolate Chip Pancakes](https://www.flickr.com/photos/thrivingveg/8623590985) by Scott Veg
+- [Banana Shake](https://www.flickr.com/photos/puck777/3045422529) by John Ong
+- [breakfast Burrito](https://www.flickr.com/photos/jeffreyww/4527795459) by jeffreyw
+- [Granola, yogurt, fruit.](https://www.flickr.com/photos/arndog/16696981528) by Arnold Gatilao
+- [Egg and Sweet Potato Hash 4](https://www.flickr.com/photos/61192399@N04/15808080517) by Katie
+- [Creamed peas on toast](https://www.flickr.com/photos/serenejournal/2059450482) by Serene Vannoy
+- [Bran flakes, banana, raisins](https://www.flickr.com/photos/kalleboo/414443823) by Karl Baron
+- [Toasted muesli](https://www.flickr.com/photos/mickaeltr/4170238532) by Mickaël T.
+- [Cornflakes with DRIED red fruit - 1](https://www.flickr.com/photos/curious-food-lover/4256605453) by Marijke Blazer
+- [Breakfast bagel](https://www.flickr.com/photos/adactio/1684382859) by Jeremy Keith
+- [Mini Croissant Sandwiches :)](https://www.flickr.com/photos/ilove9and23/13058620394) by Debbie Tingzon
+- [Tofu Mushroom Scramble](https://www.flickr.com/photos/accidentalhedonist/5781965358) by Kate Hopkins
+- [Tuesday treats! \#Froyo \#Mango \#PomegranateSeeds \#LifeAtLinkHumans \#LinkHumans](https://www.flickr.com/photos/linkhumans/16586337258) by Link Humans
+- [Fire steak and eggs](https://www.flickr.com/photos/adactio/9524745921) by Jeremy Keith
+- [\#mango\#stikky\#thailand\#rice\#5mamamagazine\#mama](https://www.flickr.com/photos/133493363@N08/20656812846) by 4 MamaMagazine
+- [Fry the corn fritters](https://www.flickr.com/photos/92795775@N00/4469193010) by Gavin Tapp
+- [Shakshuka @ Omelegg @ Amsterdam](https://www.flickr.com/photos/o_0/16998011278) by Guilhem Vellut
+- [Turkish breakfast](https://www.flickr.com/photos/pocketcultures/5164256214) by pocketcultures
+- [Eggs Baked in Roasted Tomato Sauce](https://www.flickr.com/photos/cwisnieski/5883708487) by Christine Wisnieski
+- [Poached eggs on brussel sprouts, with pesto. \#foodporn \#Venice](https://www.flickr.com/photos/adrielhampton/16234485199) by Adriel Hampton
+- [Gözleme](https://www.flickr.com/photos/antonpree/8534995760) by Anton Pree
+- [Grilled Cheese](https://www.flickr.com/photos/bruceclay/5536126272) by Bruce Clay, Inc
+- [\#Yummy hummus with chickpeas and pita bread](https://www.flickr.com/photos/coolinsights/15821625847) by Walter Lim
+- [Tzatziki](https://www.flickr.com/photos/klearchos/4824624030) by Klearchos Kapoutsis
+- [warm chickpea salad](https://www.flickr.com/photos/stone-soup/4634318265) by jules
+- [Hail Seitan (& Halloumi)](https://www.flickr.com/photos/vesa_linja-aho/11115044814) by Vesa Linja-aho
+- [Late late night dinner due to being too busy working. Quick and relatively simple stuff, not at all a cuisine. Egg scramble with cheese, chickpeas, avocado, and parsley. Healthy and tasty, though.](https://www.flickr.com/photos/kurafire/9260964466) by Faruk Ateş
+- [Common Man Vegetarian Breakfast with poached eggs, avocado, mushrooms, spinach and haloumi cheese. Yums! \#breakfast](https://www.flickr.com/photos/coolinsights/12844384643) by Walter Lim
+- [Wholegrain Barley and Oat Banana Porridge with Brown Sugar and Date Compote](https://www.flickr.com/photos/insatiablemunchies/16608633972) by insatiablemunch
+- [Cheese Pide](https://www.flickr.com/photos/jseita/6211005002) by Jun Seita
+- [chicken liver](https://www.flickr.com/photos/andreea_blog/161959217) by Andreea
+- [Mmm...spinach feta frittata](https://www.flickr.com/photos/jeffreyww/5182567699) by jeffreyw
+- [Bruschetta](https://www.flickr.com/photos/fifikins/4865096912) by Fiona Henderson
+- [Shakshuka](https://www.flickr.com/photos/joyosity/14288893837) by Joy
+- [poached eggs on toast with mushrooms](https://www.flickr.com/photos/slushpup/3370370690) by Dani Lurie
+- [bruschetta](https://flickr.com/40164909@N00/16263835074) by Sebastian Bassi
+- [omelete com malaguetas 🍴💣💣💣 \#omelete \#comida \#serranegra \#saopaulo \#malagueta \#pimenta \#chilli \#pepper](https://www.flickr.com/photos/markhillary/19998606089) by Mark Hillary
+- [curried chickpea and potato stew](https://www.flickr.com/photos/notahipster/4498070420) by Stacy Spensley
+- [Gobi Taka Tin](https://www.flickr.com/photos/rooey/5256486646) by Rooey202
+- [Potato Ball Curry](https://www.flickr.com/photos/lobsterstew/144565710) by J B
+- [Poha (Fried flattened rice)](https://www.flickr.com/photos/rovingi/305698269) by rovingI
+- [Kati rolls!](https://www.flickr.com/photos/rachelkramerbusseldotcom/3685107020) by Rachel Kramer Bussel
+- [Pepper Peach Salsa Chicken with Rice, Broccoli, and Cheese Roll](https://www.flickr.com/photos/kimberlykv/2237415270) by Kimberly Vardeman
+- [Tuna salad](https://www.flickr.com/photos/wordridden/478683867) by Jessica Spengler
+- [dy fried beef with bell peppers](https://www.flickr.com/photos/paulk/7570474076) by Paul Keller
+- [Shrimp Fried Rice](https://www.flickr.com/photos/sql_samson/4249525010) by Samson Loo
+- [Sweet Potatoes](https://www.flickr.com/photos/anniemole/2512412601) by Annie Mole
+- [Whie roasted chicken for Christmas (cooked a bit unevenly) with roast potatoes and broccolini](https://www.flickr.com/photos/naotakem/11542389816) by Naotake Murayama
+- [Fried Rice](https://www.flickr.com/photos/-adam/5313039636) by Adam Freidin
+- [New York Strip Steak And Loaded Baked Potato @ Outback Steakhouse](https://www.flickr.com/photos/lehighvalleypa/8690060573) by Lehigh Valley, PA
+- [Cheeseburger with Fries](https://www.flickr.com/photos/preppybyday/5076301075) by TheCulinaryGeek
+- [Grilled chicken](https://www.flickr.com/photos/insatiablemunchies/15708857543) by insatiablemunch
+- [lamb chops](https://www.flickr.com/photos/basykes/5459967006) by Bev Sykes
+- [Moo Shu Chicken Wraps](https://www.flickr.com/photos/75231152@N00/5474645997) by kae71463
+- [Braised beef rice. Yums.](https://www.flickr.com/photos/vernieman/12085502674) by Vernon Chan
+- [Asiago and mushroom chicken in a cream sauce \#keroscookingadventures](https://www.flickr.com/photos/kerotab/15345501258) by Kristin
+- [Tuna melt](https://www.flickr.com/photos/adactio/9579367246) by Jeremy Keith
+- [Pineapple Fried Rice](https://www.flickr.com/photos/colinmcmillen/940538285) by Colin McMillen
+- [SichuanGourmet Kung Pao Chicken](https://www.flickr.com/photos/bokchoi-snowpea/4581525478) by snowpea&bokchoi
+- [Adana Kebab](https://www.flickr.com/photos/mihir_behind_the_lens/8751146837) by mihir samel
+- [Iskender kebap. Antalya, Turquie.](https://www.flickr.com/photos/babeltravel/2905377984) by babeltravel
+- [Yogurt-marinated chicken kabobs.](https://www.flickr.com/photos/wordridden/14213158960) by Jessica Spengler
+- [Chickpea and Spinach Stew](https://www.flickr.com/photos/rooey/5160746327) by Rooey202
+- [lahmacun](https://www.flickr.com/photos/bekirbosnak/6707425515) by Bekir Boşnak
+- [Kofta](https://www.flickr.com/photos/34208312@N00/5500062615) by MIchelle DT
+- [a traditional turkish food "mantı"](https://www.flickr.com/photos/duygu/123255648) by d u y g u
+- [chicken and peppers — aug 13](https://www.flickr.com/photos/theogeo/1118249268) by Lindsey Turner
+- [Mmm...chicken livers](https://www.flickr.com/photos/jeffreyww/5097626009) by jeffreyw
+- [Stuffed bell pepper w sundried tomato and calamata olive rice](https://www.flickr.com/photos/yukochatulapoly/3984607576) by watashiwani
+- [meşhur özbek pilavı](https://www.flickr.com/photos/elifayse/98012281) by elif ayse
+- [Chicken Schnitzel Wrap](https://www.flickr.com/photos/jimwhimpey/903359839) by Jim Whimpey
+- [tomato & chickpea soup-2](https://www.flickr.com/photos/stone-soup/7369939328) by jules
+- [Chicken Shawarma Plate](https://www.flickr.com/photos/shoshanah/3856978749) by Shoshanah
+- [Chicken curry](https://www.flickr.com/photos/free-stuff/20272030271) by Brian Chow
+- [Falafel!](https://www.flickr.com/photos/youngshanahan/9762350012/) by young shanahan
+- [Lamb stew with herb mashed potatoes ラムのシチューハーブ入りマッシュポテト添え](https://www.flickr.com/photos/naotakem/9288022997) by Naotake Murayama
+- [Crab-wrapped prawns with rice](https://www.flickr.com/photos/bensutherland/15631179121) by Ben Sutherland
+- [Fattoush](https://www.flickr.com/photos/beckayork/4817761309) by Beck
+- [Arroz con Pollo - Rice with Chicken](https://www.flickr.com/photos/u-suke/4802870679) by Yusuke Kawasaki
+- [spiced beef with hummus-2](https://www.flickr.com/photos/stone-soup/7406528798) by jules
+- [Chicken and flatbread](https://www.flickr.com/photos/adactio/11951748343) by Jeremy Keith
+- [Korean spicy chicken skewers](https://www.flickr.com/photos/kfoodaddict/6325410086) by Chloe Lim
+- [Grilled lamb chops on a pilaf of brown rice and grains](https://www.flickr.com/photos/naotakem/8475565780) by Naotake Murayama
+- [Lamb Biryani](https://www.flickr.com/photos/beckayork/6776673242) by Beck
+- [Lamb Kofta](https://flickr.com/58819758@N00/14908645506) by Arnold Gatilao
+- [Bologna](https://www.flickr.com/photos/pug_girl/9168365287) by Pug Girl
+- [Penne Pasta with Kale & Sun-Dried Tomatoes (Vegan Recipe)](https://www.flickr.com/photos/sweetonveg/7244404448) by Jennifer
+- [Chicken cacciatore](https://www.flickr.com/photos/psejersen/5450599260) by Peter Sejersen
+- [Pasta fagioli](https://www.flickr.com/photos/wordridden/3555836981) by Jessica Spengler
+- [Mmm... garlic shrimp pasta](https://www.flickr.com/photos/jeffreyww/15389420838) by jeffreyw
+- [Mushroom Risotto](https://www.flickr.com/photos/arndog/2115706754) by Arnold Gatilao
+- [Smoked Chicken Pesto Penne](https://www.flickr.com/photos/gpeters/5000772035) by Geoff Peters
+- [Grilled Beef Tagliata, rucola and Parmigiano with aceto balsamico](https://www.flickr.com/photos/arndog/2142711537) by Arnold Gatilao
+- [Very compact nicoise \#circuskl](https://www.flickr.com/photos/vernieman/11352673035) by Vernon Chan
+- [lasagna](https://www.flickr.com/photos/zapthedingbat/2571666454/) by Sam Greenhalgh
+- [Tempeh Piccata](https://www.flickr.com/photos/thrivingveg/12251752846) by Scott Veg
+- [Mmm... chicken cutlets over pasta and broccoli](https://www.flickr.com/photos/jeffreyww/16256259563) by jeffreyw
+- [prawns and risotto from Chill Winston](https://www.flickr.com/photos/gpeters/3085912221) by Geoff Peters
+- [Tagliatelle al ragu](https://www.flickr.com/photos/wordridden/8666836) by Jessica Spengler
+- [Tofu tikka masala](https://www.flickr.com/photos/joyosity/18539092721) by Joy
+- [Chana masala and Dal pups at Whip In](https://www.flickr.com/photos/lo_and_behold/7840343698) by Shrie Bradford Spangler
+- [Lamb curry](https://www.flickr.com/photos/adactio/16961169) by Jeremy Keith
+- [Annapurna Aloo Gobi Mutter](https://www.flickr.com/photos/bokchoi-snowpea/4581574254) by snowpea&bokchoi
+- [Beef Rendang at The Sambal Malaysian Restaurant in Mildura](https://www.flickr.com/photos/yourmildura/11740973615) by Your Mildura
+- [al haaj bundoo khan's butter chicken](https://www.flickr.com/photos/scaredykat/11389763604) by Krista
+- [Pollo Korma](https://www.flickr.com/photos/jlastras/4119725831) by Javier Lastras
+- [Keema Curry](https://www.flickr.com/photos/sousui/14934300616) by Toukou Sousui 淙穂鶫箜
+- [Home Indian Cooking: Chicken Vindaloo, Spinach Saag](https://www.flickr.com/photos/jeffreyallen/3774396347/) by Jeffrey\_Allen
+- [Goan prawn curry](https://www.flickr.com/photos/rovingi/2203956526) by rovingI
+- [Delhi Hut Biryani](https://www.flickr.com/photos/jaygalvin/17186684696) by Jay Galvin
+- [Vegan Curry Potatoes](https://www.flickr.com/photos/elainevigneault/1729819209) by Elaine Vigneault
+- [Chemo Duck apple rings with peanut butter snack](https://www.flickr.com/photos/buzzymelibee/8466410432) by Melissa
+- [Yogurt Parfait with Blueberries](https://www.flickr.com/photos/epw/4903134042) by Pen Waggener
+- [hummus-plate](https://www.flickr.com/photos/serenejournal/2051489181) by Serene Vannoy
+- [Almond Stuffed Dates](https://www.flickr.com/photos/71430589@N02/8595620343) by Amazing Almonds
+- [Hard boiled egg.](https://www.flickr.com/photos/cbroders/21336473635) by Counse
+- [roast garbanzo beans with rosemary](https://www.flickr.com/photos/75001512@N00/4103771421) by Joel Kramer
+- [\#cloud \#white \#creamy \#yogurt \#cucumber \#foodporn](https://www.flickr.com/photos/k9d/6946349626) by j bizzie
+- [Tzatziki](https://www.flickr.com/photos/futureshape/6818317217) by Alexander Baxevanis
+- [Pistachio](https://www.flickr.com/photos/hagwall/11630796646) by Mats Hagwall
+- [Edamame](https://www.flickr.com/photos/cvander/3362210018) by Christian Van Der Henst S.
+- [Watermelon and feta salad](https://www.flickr.com/photos/fifikins/2250588188) by Fiona Henderson
+- [popcorn](https://www.flickr.com/photos/rhettmaxwell/2838177608) by Rhett Maxwell
+- [Mango smoothie from Organico cafe](https://www.flickr.com/photos/crondeau/5549130494) by Christine Rondeau
+- [kiwifruit](https://www.flickr.com/photos/johnjack/805488890) by Random McRandomhead
+- [Cheese board](https://www.flickr.com/photos/waffleboy/20246024159) by Steam Pipe Trunk Distribution Venue
+- [Pineapple chunks](https://www.flickr.com/photos/andrewmalone/2221241582) by Andrew Malone
+- [peach](https://www.flickr.com/photos/calliope/20759316184) by liz west
+- [Pomegranate Seeds - The Delicious Daily 12.12.2009](https://www.flickr.com/photos/thedelicious/4180397068) by TheDeliciousLife
+- [banana](https://www.flickr.com/photos/carlosluzz/494133453) by Carlos Luz
+- [hummus](https://www.flickr.com/photos/stone-soup/8122949121) by jules
+- [boiled peanuts](https://www.flickr.com/photos/birdies-perch/2269704972/) by mari

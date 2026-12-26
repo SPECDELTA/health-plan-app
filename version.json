@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "Real photos on 141 of the 145 meals.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.0.apk",
-  "sha256": "87b778f4950ee002e3f6ce23e02a8afb4897b06a9a74e7744a0c3fc18df092ce"
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "Send the week to your cook as a PDF, like or dislike meals, and no meal twice a week.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-2.1.apk",
+  "sha256": "827e8d0714ee150c47559ff7884ff7d3e006e18ae68e631eb98dd05b9d28b744"
 }
