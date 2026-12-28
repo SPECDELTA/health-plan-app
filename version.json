@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "notes": "Gemini is removed. Use my photo stays.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.2.apk",
-  "sha256": "2004e4dd1f78928816137cade0cb3a7b9e3f6f21d6885f098a9813885a1993b4"
+  "versionCode": 24,
+  "versionName": "3.3",
+  "notes": "148 main meals you picked are in the app.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.3.apk",
+  "sha256": "9cb2fb83f4b1d1a7b9fc6fe2ed31f09013dd71cc3d7b4ac41aa9bac3d5ad65fc"
 }
