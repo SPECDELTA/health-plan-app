@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "notes": "148 main meals you picked are in the app.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.3.apk",
-  "sha256": "9cb2fb83f4b1d1a7b9fc6fe2ed31f09013dd71cc3d7b4ac41aa9bac3d5ad65fc"
+  "versionCode": 25,
+  "versionName": "3.4",
+  "notes": "The 20 snacks you picked are in the app.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.4.apk",
+  "sha256": "d81c7e08cb779fe43e8697fea49be30add3eacb9b4f864859e78a58a52b7fbf8"
 }
