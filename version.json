@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "notes": "The 20 snacks you picked are in the app.",
-  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.4.apk",
-  "sha256": "d81c7e08cb779fe43e8697fea49be30add3eacb9b4f864859e78a58a52b7fbf8"
+  "versionCode": 26,
+  "versionName": "3.5",
+  "notes": "No message any more when you change a meal's photo.",
+  "apk": "https://raw.githubusercontent.com/SPECDELTA/health-plan-app/main/health-plan-3.5.apk",
+  "sha256": "afad2899d8e45efa350b3ae6e975cc1fda9f7584d034571c1be22ebbfa51a4c0"
 }
